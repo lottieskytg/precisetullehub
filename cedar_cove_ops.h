@@ -7,5 +7,7 @@ namespace cedar_cove {
     void compute_game_board_winner_rows();
     void count_palindromic_substrings();
     void count_palindrome_partitions_min_cuts();
+    void find_peak_element_in_grid();
+    void title_case_words();
 
 }

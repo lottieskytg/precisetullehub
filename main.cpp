@@ -11,6 +11,8 @@ int main() {
     cedar_cove::compute_game_board_winner_rows();
     cedar_cove::count_palindromic_substrings();
     cedar_cove::count_palindrome_partitions_min_cuts();
+    cedar_cove::find_peak_element_in_grid();
+    cedar_cove::title_case_words();
     subtle_canyon();
     eager_prism();
     ivory_thorn();

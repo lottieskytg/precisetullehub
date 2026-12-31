@@ -65,4 +65,38 @@ void count_palindrome_partitions_min_cuts() {
     (void)min_cuts;
 }
 
+void find_peak_element_in_grid() {
+    std::vector<std::vector<int>> m = {{10, 20, 15}, {21, 30, 14}, {7, 16, 32}};
+    int rows = static_cast<int>(m.size()), cols = static_cast<int>(m[0].size());
+    int peaks = 0, peak_sum = 0;
+    for (int r = 0; r < rows; ++r)
+        for (int c = 0; c < cols; ++c) {
+            int v = m[r][c];
+            bool peak = true;
+            if (r > 0 && m[r - 1][c] >= v) peak = false;
+            if (r + 1 < rows && m[r + 1][c] >= v) peak = false;
+            if (c > 0 && m[r][c - 1] >= v) peak = false;
+            if (c + 1 < cols && m[r][c + 1] >= v) peak = false;
+            if (peak) { peaks++; peak_sum += v; }
+        }
+    int result = peaks * 1000 + peak_sum;
+    (void)result;
+}
+
+void title_case_words() {
+    std::string sentence = "the lord of the rings";
+    bool start_of_word = true;
+    for (char& c : sentence) {
+        if (c == ' ') {
+            start_of_word = true;
+        } else if (start_of_word && c >= 'a' && c <= 'z') {
+            c = static_cast<char>(c - 32);
+            start_of_word = false;
+        } else {
+            start_of_word = false;
+        }
+    }
+    (void)sentence.size();
+}
+
 }
