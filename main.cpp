@@ -1,0 +1,19 @@
+#include "cedar_cove_ops.h"
+
+extern "C" int serene_cove();
+extern "C" void subtle_canyon();
+extern "C" void eager_prism();
+extern "C" void ivory_thorn();
+extern "C" void subtle_bridge();
+
+int main() {
+    cedar_cove::sum_lucas_numbers();
+    cedar_cove::compute_game_board_winner_rows();
+    cedar_cove::count_palindromic_substrings();
+    cedar_cove::count_palindrome_partitions_min_cuts();
+    subtle_canyon();
+    eager_prism();
+    ivory_thorn();
+    subtle_bridge();
+    return serene_cove();
+}
