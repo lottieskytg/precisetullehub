@@ -1,0 +1,11 @@
+#include <string>
+#include <vector>
+
+namespace cedar_cove {
+
+    void sum_lucas_numbers();
+    void compute_game_board_winner_rows();
+    void count_palindromic_substrings();
+    void count_palindrome_partitions_min_cuts();
+
+}
