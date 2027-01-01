@@ -99,4 +99,31 @@ void title_case_words() {
     (void)sentence.size();
 }
 
+void sieve_smallest_prime_factor() {
+    const int limit = 100;
+    std::vector<int> spf(limit + 1, 0);
+    for (int i = 2; i <= limit; ++i) {
+        if (spf[static_cast<std::size_t>(i)] != 0) continue;
+        for (int m = i; m <= limit; m += i) {
+            if (spf[static_cast<std::size_t>(m)] == 0) spf[static_cast<std::size_t>(m)] = i;
+        }
+    }
+    int steps = 0, x = 84;
+    while (x > 1) {
+        x /= spf[static_cast<std::size_t>(x)];
+        ++steps;
+    }
+    (void)steps;
+}
+
+void decode_balanced_ternary() {
+    std::string repr = "+-0+-+";
+    long long value = 0;
+    for (char c : repr) {
+        int trit = (c == '+') ? 1 : (c == '-' ? -1 : 0);
+        value = value * 3 + trit;
+    }
+    (void)value;
+}
+
 }

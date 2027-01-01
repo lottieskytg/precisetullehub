@@ -9,5 +9,7 @@ namespace cedar_cove {
     void count_palindrome_partitions_min_cuts();
     void find_peak_element_in_grid();
     void title_case_words();
+    void sieve_smallest_prime_factor();
+    void decode_balanced_ternary();
 
 }

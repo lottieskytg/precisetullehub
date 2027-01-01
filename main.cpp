@@ -13,6 +13,8 @@ int main() {
     cedar_cove::count_palindrome_partitions_min_cuts();
     cedar_cove::find_peak_element_in_grid();
     cedar_cove::title_case_words();
+    cedar_cove::sieve_smallest_prime_factor();
+    cedar_cove::decode_balanced_ternary();
     subtle_canyon();
     eager_prism();
     ivory_thorn();
