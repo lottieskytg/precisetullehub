@@ -11,5 +11,7 @@ namespace cedar_cove {
     void title_case_words();
     void sieve_smallest_prime_factor();
     void decode_balanced_ternary();
+    void longest_common_subsequence_table();
+    void check_array_sorted_flags();
 
 }

@@ -126,4 +126,35 @@ void decode_balanced_ternary() {
     (void)value;
 }
 
+void longest_common_subsequence_table() {
+    std::string x = "AGGTAB", y = "GXTXAYB";
+    std::vector<std::vector<int>> table(x.size() + 1, std::vector<int>(y.size() + 1, 0));
+    for (std::size_t i = 1; i <= x.size(); ++i) {
+        for (std::size_t j = 1; j <= y.size(); ++j) {
+            if (x[i - 1] == y[j - 1]) table[i][j] = table[i - 1][j - 1] + 1;
+            else table[i][j] = table[i - 1][j] > table[i][j - 1] ? table[i - 1][j] : table[i][j - 1];
+        }
+    }
+    int lcs = table[x.size()][y.size()];
+    (void)lcs;
+}
+
+void check_array_sorted_flags() {
+    std::vector<std::vector<int>> cases = {{1, 2, 2, 3}, {5, 4, 3}, {9, 7, 7, 2}, {4, 1, 5}};
+    int ascending = 0, descending = 0, unsorted = 0;
+    for (const auto& c : cases) {
+        bool asc = true, desc = true;
+        for (std::size_t i = 1; i < c.size(); ++i) {
+            if (c[i] < c[i - 1]) asc = false;
+            if (c[i] > c[i - 1]) desc = false;
+        }
+        if (asc) ++ascending;
+        if (desc) ++descending;
+        if (!asc && !desc) ++unsorted;
+    }
+    (void)ascending;
+    (void)descending;
+    (void)unsorted;
+}
+
 }

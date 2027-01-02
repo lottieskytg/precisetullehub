@@ -15,6 +15,8 @@ int main() {
     cedar_cove::title_case_words();
     cedar_cove::sieve_smallest_prime_factor();
     cedar_cove::decode_balanced_ternary();
+    cedar_cove::longest_common_subsequence_table();
+    cedar_cove::check_array_sorted_flags();
     subtle_canyon();
     eager_prism();
     ivory_thorn();
